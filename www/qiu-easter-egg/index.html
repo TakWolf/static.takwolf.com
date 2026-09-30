@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>小丘动画</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="app-bar">小丘动画</header>
+    <main class="content">
+        <button id="demo-button" class="demo-button" type="button">跳！</button>
+    </main>
+
+    <template id="score-up-template">
+        <div class="score-overlay" role="status" aria-live="polite" aria-label="彩蛋动画">
+            <img class="green-circle" src="assets/qiu_anim_circle_0.png" alt="">
+            <div class="qiu-anchor">
+                <div class="qiu-motion">
+                    <div class="ear-slot ear-slot-left">
+                        <img src="assets/qiu_anim_qiu_ear_left.png" alt="">
+                    </div>
+                    <div class="ear-slot ear-slot-right">
+                        <img src="assets/qiu_anim_qiu_ear_right.png" alt="">
+                    </div>
+                    <img class="qiu-head" src="assets/qiu_anim_qiu_head.png" alt="">
+                    <img class="qiu-eyes" src="assets/qiu_anim_qiu_eyes.png" alt="">
+                </div>
+            </div>
+            <div class="score-text"></div>
+        </div>
+    </template>
+
+    <script src="app.js"></script>
+</body>
+</html>
